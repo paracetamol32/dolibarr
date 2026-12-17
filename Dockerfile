@@ -1,6 +1,6 @@
-# PHP 8.3.37 : correctif du 2026-11-19 (session, FPM, RCE).
+# PHP 8.3.38 : correctif du 2026-12-17 (RCE mod_php Apache, SQLi gb18030, echappement shell, OPcache, DoS).
 # Variante bookworm : l'extension imap a besoin de libc-client (uw-imap), absent de Debian trixie.
-FROM php:8.3.37-apache-bookworm@sha256:39d083f7e0908f493d30f119654d555a4f7c225a3a7d4daec9df528ddf416bbc
+FROM php:8.3.38-apache-bookworm@sha256:d649b8f6c261f5aa992d418e585383d84d528970b32c9776111aa16ed72052ee
 
 LABEL maintainer="dm@vecteur.it"
 
